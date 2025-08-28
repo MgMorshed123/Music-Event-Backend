@@ -13,7 +13,7 @@ const app = express();
 // CORS configuration to allow only frontend URL
 app.use(
   cors({
-    origin: "https://music-event-three.vercel.app",
+    origin: "https://music-event-srmk.onrender.com",
     methods: ["GET", "POST", "PUT", "DELETE"],
     credentials: true, // if you want to send cookies
   })
